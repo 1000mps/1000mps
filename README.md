@@ -6,8 +6,8 @@
 <div align="center">
   <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;">Git hub...🤓</h2>
   <div>
-    <a href="https://github.com/riinti">
-         <img src="https://github-readme-stats.vercel.app/api?username=riinti&show_icons=true&include_all_commits=true&hide_border=true&bg_color=30,b7b7a4,ffe8d6&title_color=fff&text_color=fff" alt="riinti's github stats" />
+    <a href="https://github.com/1000mps">
+         <img src="https://github-readme-stats.vercel.app/api?username=1000mps&show_icons=true&include_all_commits=true&hide_border=true&bg_color=30,b7b7a4,ffe8d6&title_color=fff&text_color=fff" alt="1000mps's github stats" />
     </a>
   </div>
 </div>
@@ -48,7 +48,7 @@
 
     
 <!--
-**riinti/riinti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**1000mps/1000mps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
